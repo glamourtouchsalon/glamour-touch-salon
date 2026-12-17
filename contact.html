@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Glamour Touch Salon</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Glamour Touch</a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-section">
+            <h1>Contact Glamour Touch Salon</h1>
+
+            <p>
+                We would love to hear from you!
+                Fill in the form below to request an appointment.
+            </p>
+
+            <form id="appointment-form">
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name"
+                    name="name" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email"
+                    name="email" required>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone"
+                    name="phone" required>
+
+                <label for="service">Choose a Service:</label>
+                <select id="service" name="service" required>
+                    <option value="">Select a service</option>
+                    <option value="Hair Styling">Hair Styling</option>
+                    <option value="Makeup">Makeup</option>
+                    <option value="Nail Care">Nail Care</option>
+                </select>
+
+                <label for="message">Your Message:</label>
+                <textarea id="message" name="message"
+                    rows="5" required></textarea>
+
+                <button type="submit">Send Request</button>
+
+                <p id="form-message" aria-live="polite"></p>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Glamour Touch Salon.
+        All rights reserved.</p>
+    </footer>
+
+    <script>
+        const form = document.getElementById("appointment-form");
+
+        form.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            if (form.checkValidity()) {
+                document.getElementById("form-message").textContent =
+                    "Thank you! Your appointment request has been received.";
+                form.reset();
+            }
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,279 @@
+
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffaf7;
+    color: #352b2b;
+    line-height: 1.6;
+}
+
+/* NAVIGATION BAR */
+header {
+    background-color: #f3dede;
+    padding: 20px 7%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #9b6269;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #352b2b;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #b17a54;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* HERO SECTION */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 70px 7%;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.welcome {
+    color: #b17a54;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 45px;
+    color: #9b6269;
+    margin: 15px 0;
+}
+
+.hero-text p {
+    margin-bottom: 20px;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    background-color: #a66d73;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background-color: #815159;
+}
+
+/* ABOUT SECTION */
+.about {
+    text-align: center;
+    padding: 65px 10%;
+    background-color: #f8eaea;
+}
+
+.about h2,
+.services h2 {
+    font-size: 32px;
+    color: #9b6269;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+}
+
+/* SERVICES SECTION */
+.services {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    padding-bottom: 20px;
+}
+
+.service-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.service-card h3 {
+    color: #9b6269;
+    margin: 15px 0 5px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #352b2b;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        right: 0;
+        width: 100%;
+        background-color: #f3dede;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 6%;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* CONTACT PAGE */
+
+.contact-section {
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.contact-section h1 {
+    text-align: center;
+    color: #9b6269;
+    margin-bottom: 15px;
+}
+
+.contact-section > p {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+#appointment-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#appointment-form label {
+    font-weight: bold;
+    color: #444;
+}
+
+#appointment-form input,
+#appointment-form select,
+#appointment-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+#appointment-form button {
+    background: #9b6269;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#appointment-form button:hover {
+    background: #75434c;
+}
+
+#form-message {
+    color: green;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .contact-section {
+        margin: 25px 15px;
+        padding: 20px;
+    }
+}
